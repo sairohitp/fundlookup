@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/fundlookup",
+  "branch": "main",
+  "title": "FundLookup",
+  "description": "Search grants, funds and schemes in one place, with detail views for each fund and grant.",
+  "accent": "#a61e4d",
+  "app": "https://sairohitp.github.io/fundlookup/"
+}
